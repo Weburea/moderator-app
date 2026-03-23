@@ -1,0 +1,5 @@
+includes/pdoconfig.php
+vendor/
+.DS_Store
+*.log
+text.md
